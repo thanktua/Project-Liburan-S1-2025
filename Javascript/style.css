@@ -1,0 +1,92 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+}
+
+section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    max-width: 700px;
+    padding: 20px;
+    background-color: rgb(190, 190, 190);
+    border-radius: 20px;
+    box-shadow: 0px 20px 40px black;
+}
+
+.nama {
+    padding: 5px 10px;
+    border: none;
+}
+
+.nilai {
+    padding: 5px 10px;
+    border: none;
+}
+
+.add {
+    padding: 5px 10px;
+    border-radius: 5px;
+    background-color: rgb(54, 54, 245);
+    cursor: pointer;
+    border: none;
+}
+
+.add:hover {
+    transition: 0.3s ease;
+    background-color: blue;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table th,td {
+    border: 1px solid black;
+    text-align: center;
+    padding: 5px;
+    gap: 5px;
+}
+
+.wraper-function {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.buttonHapus {
+    padding: 5px 10px;
+    background-color: red;
+    border: none;
+    margin-right: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+ 
+.buttonHapus:hover {
+    transition: 0.3s ease;
+    background-color: rgb(240, 137, 137);
+}
+
+.buttonEdit {
+    padding: 5px 10px;
+    background-color: green;
+    border: none;
+    margin-left: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.buttonEdit:hover {
+    transition: 0.3s ease;
+    background-color: rgb(32, 180, 32);
+}

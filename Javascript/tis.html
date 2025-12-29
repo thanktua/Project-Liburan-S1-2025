@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Belajar LocalStorage</h1>
+    <input type="text" placeholder="Nama" id="nama">
+    <button id="btn">Tambah</button>
+    <ul id="place">
+
+    </ul>
+
+    <script>
+        let nama = document.getElementById("nama");
+        let btn = document.getElementById("btn");
+        let place = document.getElementById("place");
+
+        let data = JSON.parse(localStorage.getItem("nama")) || [];
+
+        function render() {
+            place.innerHTML = "";
+
+            data.forEach(function(item, index) {
+                let li = document.createElement("li");
+                li.textContent = item + " ";
+
+                let dlt = document.createElement("button");
+                dlt.textContent = "Hapus";
+
+                dlt.addEventListener("click", function() {
+                    data.splice(index, 1);
+                    localStorage.setItem("nama", JSON.stringify(data));
+                    render()
+                });
+
+                place.appendChild(li);
+                li.appendChild(dlt);
+            });
+        }
+
+        render();
+
+        btn.addEventListener("click", function() {
+            const namaR = nama.value.trim();
+            if (nama.value === "") return;
+
+            data.push(namaR);
+            localStorage.setItem("nama", JSON.stringify(data));
+    
+            nama.value = "";
+            render();
+        });
+    </script>
+</body>
+</html>
